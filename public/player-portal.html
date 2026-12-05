@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SPIN BACK CLANS player portal: server status, store, clans, stats and community calendar.">
+<title>Player Portal — SPIN BACK CLANS</title>
+<link rel="icon" href="/media/spinback-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/theme-spinback.css">
+<link rel="stylesheet" href="/ui-extras.css">
+<link rel="stylesheet" href="/motion.css">
+<link rel="stylesheet" href="/player-portal.css">
+<script src="/theme.js"></script>
+<script defer src="/config.js"></script>
+<script defer src="/apiHelper.js"></script>
+<script defer src="/player-portal.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#portalMain">Skip to content</a>
+<header class="pp-header"><div class="wrap"><nav>
+<a class="logo" href="/"><img src="/media/spinback-icon.svg" alt="" width="34" height="34">SPIN BACK <span class="accent">CLANS</span></a>
+<div class="nav-links"><a href="/">Main site</a><a href="/status.html">Bot status</a><a href="#store" data-page-link="store">Store</a></div>
+<a class="btn ghost pp-login" href="#account" aria-disabled="true">Player sign-in · coming soon</a>
+</nav></div></header>
+<main id="portalMain" class="pp-wrap">
+<section class="pp-hero">
+<div class="pp-kicker">RUST CONSOLE EDITION · PLAYER PORTAL</div>
+<h1>SPIN BACK <span>CLANS</span></h1>
+<p>Your server hub for status, community perks, clans, stats and wipe information.</p>
+<div class="pp-region"><label for="regionSelect">Server region</label><select id="regionSelect"><option value="EU">EU</option><option value="NA">NA</option><option value="AU">AU</option></select><span id="regionNote">EU server data is not connected yet.</span></div>
+<div class="pp-stats">
+<div><small>Server status</small><strong id="serverState">Not connected</strong></div>
+<div><small>Players online</small><strong id="playersOnline">—</strong></div>
+<div><small>Queue</small><strong id="queueCount">—</strong></div>
+</div>
+</section>
+<section class="pp-sale" aria-live="polite"><div><strong>WIPE DAY SALE · 15% OFF ELIGIBLE ITEMS</strong><p id="wipeCountdown">Next scheduled wipe: Friday, 8:00 PM UK time.</p><small>Sale starts 48 hours before the configured wipe and ends when wipe begins. Checkout is not enabled yet.</small></div></section>
+<div class="pp-layout">
+<aside class="pp-sidebar" aria-label="Player portal navigation">
+<button class="active" data-page="home">⌂ <span>Home</span></button>
+<button data-page="store">▣ <span>Store</span></button>
+<button data-page="gems">✧ <span>Gems</span></button>
+<button data-page="battlepass">♜ <span>Battle Pass</span></button>
+<button data-page="clans">⚑ <span>Clans</span></button>
+<button data-page="leaderboard">▤ <span>Leaderboard</span></button>
+<button data-page="streamers">◉ <span>Streamers</span></button>
+<button data-page="calendar">▦ <span>Calendar</span></button>
+<div class="pp-profile-title">PLAYER MENU</div>
+<button data-page="profile">Profile</button>
+<button data-page="inventory">Inventory</button>
+<button data-page="challenges">Daily Challenges</button>
+<button data-page="wipe">Wipe Recap</button>
+<button data-page="account">Account & settings</button>
+</aside>
+<section id="portalContent" class="pp-content" aria-live="polite"></section>
+</div>
+</main>
+<footer class="pp-footer">SPIN BACK CLANS · Player Portal · Account services, server feeds and checkout will be enabled after their secure integrations are ready.</footer>
+</body>
+</html>
