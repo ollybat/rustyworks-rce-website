@@ -6,6 +6,7 @@ dependencies, and one small build step that copies `public/` into the deployable
 bundle and strips the comments out of the shipping copies.
 
 - Homepage - https://spinback-j7ao5f.camelai.app/
+- Player Portal preview - /player-portal.html (SPIN BACK CLANS)
 - Live status - /status.html
 - Command reference - /commands.html
 - Kit Studio - /dashboard/kitbuilder.html
@@ -14,6 +15,8 @@ bundle and strips the comments out of the shipping copies.
 ## What is in the tree
 
 `public/` is the site itself, and the source of truth for every file that ships.
+
+The Player Portal preview lives in `public/player-portal.html`, `public/player-portal.css` and `public/player-portal.js`. It is a UI preview only: player authentication, per-region server feeds, player stats, inventory, payment checkout and fulfilment are not connected yet. Do not enable purchases until verified payment and delivery flows are implemented.
 
 ```
 index.html                Homepage
